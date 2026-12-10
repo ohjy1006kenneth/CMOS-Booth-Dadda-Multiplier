@@ -12,3 +12,17 @@
 
 # Simulation logs
 *.log
+
+# Quantus temporary files
+.QRC.run
+.preRcx.Last.State
+.qrc.Last.state
+.tmp_*/
+logs_*/
+
+# Cadence simulation history and results
+/MULT8_TB/maestro/history/
+/MULT8_TB/maestro/results/
+
+# Generated PPA waveforms and analysis data
+/MULT8_TB/results/
