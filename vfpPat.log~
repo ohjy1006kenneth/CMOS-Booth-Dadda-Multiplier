@@ -1,0 +1,55 @@
+	DbIn: master = 6, inst = 12
+# of net = 107 (0, 43, 48, 16), net length = 4511437
+patOptAllPin: ***** Adjusting Buses
+patOptAllPin: ***** Assigning ranges, 0
+patOptAllPin: ***** Assigning ranges, 1
+patOptAllPin: ***** Assigning slots, 0
+patOptAllPin: ***** Assigning slots, 1
+patOptAllPin: ***** Assigning slots, 0
+patOptAllPin: ***** Assigning slots, 1
+patOptAllPin: ***** Assigning slots, 0
+patOptAllPin: ***** Assigning slots, 1
+patOptAllPin: ***** Assigning slots, 0
+patOptAllPin: ***** Assigning slots, 1
+patOptAllPin: ***** Assigning slots, 0
+patOptAllPin: ***** Assigning slots, 1
+patOptAllPin: ***** Assigning slots, 0
+patOptAllPin: ***** Assigning slots, 1
+patOptAllPin: ***** Assigning slots, 0
+patOptAllPin: ***** Assigning slots, 1
+patOptAllPin: ***** Assigning slots, 0
+patOptAllPin: ***** Assigning slots, 1
+patOptAllPin: ***** Assigning slots, 0
+patOptAllPin: ***** Assigning slots, 1
+patOptAllPin: ***** Assigning slots, 0
+patOptAllPin: ***** Assigning slots, 1
+patOptAllPin: ***** Assigning slots, 0
+patOptAllPin: ***** Assigning slots, 1
+patOptAllPin: ***** Assigning slots, 0
+patOptAllPin: ***** Assigning slots, 1
+patOptAllPin: ***** Assigning slots, 0
+patOptAllPin: ***** Assigning slots, 1
+patOptAllPin: ***** Assigning slots, 0
+patOptAllPin: ***** Assigning slots, 1
+patOptAllPin: ***** Assigning unconnected pins.
+patOptAllPin: ***** Mapping Buses to slots
+Soft block MULT8 layout has 34 pins assigned.
+
+Net length before Optimization = 2382.65 
+
+Net length after Optimization = 2678.67 
+
+Net length percentage improvement after Optimization = -12.42 
+
+The pin optimizer ran successfully..
+
+Clean up memory.
+patSlot [29 pages] alloc 1827 (350784 bytes), use 1778 (341376 bytes)
+patSlist [0 pages] alloc 0 (0 bytes), use 0 (0 bytes)
+patNlist [0 pages] alloc 0 (0 bytes), use 0 (0 bytes)
+patInst [1 pages] alloc 63 (4536 bytes), use 12 (864 bytes)
+patPinst [5 pages] alloc 315 (12600 bytes), use 267 (10680 bytes)
+patPlist [1 pages] alloc 63 (1008 bytes), use 34 (544 bytes)
+patCell [1 pages] alloc 15 (2160 bytes), use 6 (864 bytes)
+patPointer [1 pages] alloc 1023 (8184 bytes), use 444 (3552 bytes)
+char [2 pages] alloc 2046 (2046 bytes), use 1468 (1468 bytes)
