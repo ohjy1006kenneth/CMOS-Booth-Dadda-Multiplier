@@ -1,3 +1,13 @@
 *.cdslck
 *.cdslck.*
 *.log
+
+# Cadence generated files
+.cadence/dfII/history/
+.cadence/pvs/
+.cadence/xstream/OUT/
+
+# OpenAccess temporary files
+*.oacache
+*.cdslck
+*.cdslck.*
