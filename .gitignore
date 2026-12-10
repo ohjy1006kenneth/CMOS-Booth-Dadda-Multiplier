@@ -3,11 +3,12 @@
 *.log
 
 # Cadence generated files
-.cadence/dfII/history/
-.cadence/pvs/
-.cadence/xstream/OUT/
+.cadence/
 
 # OpenAccess temporary files
 *.oacache
 *.cdslck
 *.cdslck.*
+
+# Simulation logs
+*.log
