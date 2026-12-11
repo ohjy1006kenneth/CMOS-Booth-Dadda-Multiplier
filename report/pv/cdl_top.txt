@@ -1,0 +1,9 @@
+.SUBCKT MULT8 a0 a1 a2 a3 a4 a5 a6 a7 b0 b1 b2 b3 b4 b5 b6 b7 p0 p1 p2 p3 p4 
++ p5 p6 p7 p8 p9 p10 p11 p12 p13 p14 p15 vdd vss
+*.PININFO a0:I a1:I a2:I a3:I a4:I a5:I a6:I a7:I b0:I b1:I b2:I b3:I b4:I 
+*.PININFO b5:I b6:I b7:I vdd:I vss:I p0:O p1:O p2:O p3:O p4:O p5:O p6:O p7:O 
+*.PININFO p8:O p9:O p10:O p11:O p12:O p13:O p14:O p15:O
+XI3 b6 b5 b7 neg_3 vdd vss x1_3 x2_3 / ENC
+XI2 b4 b3 b5 neg_2 vdd vss x1_2 x2_2 / ENC
+XI1 b2 b1 b3 neg_1 vdd vss x1_1 x2_1 / ENC
+XI0 b0 vss b1 neg_0 vdd vss x1_0 x2_0 / ENC
