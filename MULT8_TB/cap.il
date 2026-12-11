@@ -7,6 +7,6 @@ procedure(m8Layout(m8Cell m8W m8H)
       m8Win~>stopLevel = 32
       hiRedraw(m8Win)
       m8File = strcat(getShellEnvVar("HOME") "/final/report/cap/" m8Cell "_layout.png")
-      m8Ok = errset(hiExportImage(?fileName m8File ?window m8Win ?width m8W ?height m8H ?exportRegion "fullDesign") t)
+      m8Ok = errset(hiExportImage(?fileName m8File ?window m8Win ?width m8W ?height m8H ?exportRegion 'entireDesign) t)
       printf("m8Layout %s -> %s %L\n" m8Cell m8File m8Ok))
     m8Win))
