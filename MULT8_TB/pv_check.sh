@@ -5,6 +5,7 @@
 #
 # Usage (from a Cadence shell):  bash MULT8_TB/pv_check.sh [plain|convpin]
 #   convpin: stream out with pin names written as text (-convertPin geomAndText)
+#   pintext: add a text label at every top-level pin (as the PVS GUI does) before DRC/LVS
 set -uo pipefail
 VARIANT="${1:-plain}"
 case "$VARIANT" in
@@ -35,6 +36,12 @@ strmout -library $LIB -strmFile $D/$TOP.gds -topCell $TOP -view layout \
 echo "strmout: $(ls -l $D/$TOP.gds 2>&1)" | tee -a "$OUT/env.txt"
 tail -15 $D/strmout.txt > "$OUT/strmout_tail.txt" 2>/dev/null
 grep -iE "warn|error" $D/strmout.txt | head -10 >> "$OUT/strmout_tail.txt"
+if [[ "$VARIANT" == pintext ]]; then
+  (cd "$ROOT"; virtuoso -nograph -replay "$TB/pins.il" -log $D/pins_virtuoso.txt > /dev/null 2>&1)
+  cp "$ROOT/report/pv/pins_layout.txt" "$OUT/pins_layout.txt"
+  python3 "$TB/gds_add_pin_text.py" $D/$TOP.gds $D/${TOP}_pt.gds $TOP "$OUT/pins_layout.txt" > "$OUT/pin_text.txt" 2>&1 \
+    && mv $D/${TOP}_pt.gds $D/$TOP.gds
+fi
 python3 "$TB/gds_texts.py" $D/$TOP.gds $TOP > "$OUT/gds_texts.txt" 2>&1
 grep -n -iE "text|label|attach|port" $P/pvs/pvlLVS.rul | head -80 > "$OUT/rul_text.txt"
 grep -iE "pin|label|text" $P/gpdk045/gpdk045.layermap | head -80 > "$OUT/layermap_pins.txt"
