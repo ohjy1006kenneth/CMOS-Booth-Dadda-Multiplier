@@ -1,0 +1,22 @@
+5:// Design view name: schematic
+13:// View name: schematic
+50:// View name: schematic
+69:// View name: schematic
+82:// View name: schematic
+101:// View name: schematic
+110:// View name: schematic
+124:// View name: schematic
+155:// View name: schematic
+192:// View name: schematic
+201:// View name: schematic
+219:// View name: schematic
+228:// View name: schematic
+240:// View name: schematic
+276:// View name: schematic
+301:// View name: schematic
+332:// View name: schematic
+335:V0 (net36 0) vsource dc=1.1 type=dc
+356:tran tran stop=100n write="spectre.ic" writefinal="spectre.fc" \
+365:saveOptions options save=allpub
+367:vec_include "/home/ecegridfs/a/559mg109/simulation/vdd_sweep/schematic_1.1/input.vec"
+368:save V0:p
