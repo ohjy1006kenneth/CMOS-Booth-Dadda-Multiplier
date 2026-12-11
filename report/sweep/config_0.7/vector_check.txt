@@ -38,223 +38,91 @@
 	Number of Z's matched correctly				= 0
 	Number of total states matched correctly	= 10
 	Number of total errors						= 0
-****VectorCheck of logic state for p5:	Number of total vector checks				= 10
+****VectorCheck of logic state for p5: All good!
+	Number of total vector checks				= 10
+	Number of X's matched correctly				= 0
+	Number of Zero's matched correctly			= 8
+	Number of One's matched correctly			= 2
+	Number of Z's matched correctly				= 0
+	Number of total states matched correctly	= 10
+	Number of total errors						= 0
+****VectorCheck of logic state for p6: All good!
+	Number of total vector checks				= 10
 	Number of X's matched correctly				= 0
 	Number of Zero's matched correctly			= 6
-	Number of One's matched correctly			= 1
+	Number of One's matched correctly			= 4
 	Number of Z's matched correctly				= 0
-	Number of total states matched correctly	= 7
-	Number of total errors						= 4
-	From 3.507203e-08 to 3.534089e-08, Expected state = zero, Actual state = u
-	From 5.500000e-08 to 5.544957e-08, Expected state = zero, Actual state = one
-	From 5.544957e-08 to 5.581003e-08, Expected state = zero, Actual state = u
-	From 7.500000e-08 to 7.522211e-08, Expected state = one, Actual state = u
-****VectorCheck of logic state for p6:	Number of total vector checks				= 10
+	Number of total states matched correctly	= 10
+	Number of total errors						= 0
+****VectorCheck of logic state for p7: All good!
+	Number of total vector checks				= 10
 	Number of X's matched correctly				= 0
 	Number of Zero's matched correctly			= 5
-	Number of One's matched correctly			= 2
-	Number of Z's matched correctly				= 0
-	Number of total states matched correctly	= 7
-	Number of total errors						= 6
-	From 2.500000e-08 to 2.508149e-08, Expected state = one, Actual state = zero
-	From 2.508149e-08 to 2.534860e-08, Expected state = one, Actual state = u
-	From 5.500000e-08 to 5.590953e-08, Expected state = zero, Actual state = one
-	From 5.590953e-08 to 5.626488e-08, Expected state = zero, Actual state = u
-	From 7.500000e-08 to 7.512400e-08, Expected state = one, Actual state = zero
-	From 7.512400e-08 to 7.539261e-08, Expected state = one, Actual state = u
-****VectorCheck of logic state for p7:	Number of total vector checks				= 10
-	Number of X's matched correctly				= 0
-	Number of Zero's matched correctly			= 3
-	Number of One's matched correctly			= 2
-	Number of Z's matched correctly				= 0
-	Number of total states matched correctly	= 5
-	Number of total errors						= 10
-	From 2.500000e-08 to 2.566473e-08, Expected state = one, Actual state = zero
-	From 2.566473e-08 to 2.593328e-08, Expected state = one, Actual state = u
-	From 3.500000e-08 to 3.526878e-08, Expected state = zero, Actual state = u
-	From 5.500000e-08 to 5.635058e-08, Expected state = zero, Actual state = one
-	From 5.635058e-08 to 5.670603e-08, Expected state = zero, Actual state = u
-	From 7.500000e-08 to 7.572766e-08, Expected state = one, Actual state = zero
-	From 7.572766e-08 to 7.599554e-08, Expected state = one, Actual state = u
-	From 9.500000e-08 to 9.512520e-08, Expected state = one, Actual state = u
-	From 9.512520e-08 to 9.568208e-08, Expected state = one, Actual state = zero
-	From 9.568208e-08 to 9.593976e-08, Expected state = one, Actual state = u
-****VectorCheck of logic state for p8:	Number of total vector checks				= 10
-	Number of X's matched correctly				= 0
-	Number of Zero's matched correctly			= 0
-	Number of One's matched correctly			= 2
-	Number of Z's matched correctly				= 0
-	Number of total states matched correctly	= 2
-	Number of total errors						= 16
-	From 2.500000e-08 to 2.626258e-08, Expected state = one, Actual state = zero
-	From 2.626258e-08 to 2.653343e-08, Expected state = one, Actual state = u
-	From 3.500000e-08 to 3.534887e-08, Expected state = zero, Actual state = one
-	From 3.534887e-08 to 3.570634e-08, Expected state = zero, Actual state = u
-	From 4.500000e-08 to 4.510443e-08, Expected state = zero, Actual state = u
-	From 5.543503e-08 to 5.568908e-08, Expected state = zero, Actual state = u
-	From 5.568908e-08 to 5.678778e-08, Expected state = zero, Actual state = one
-	From 5.678778e-08 to 5.714352e-08, Expected state = zero, Actual state = u
-	From 6.500000e-08 to 6.514828e-08, Expected state = one, Actual state = zero
-	From 6.514828e-08 to 6.540158e-08, Expected state = one, Actual state = u
-	From 7.500000e-08 to 7.631996e-08, Expected state = one, Actual state = zero
-	From 7.631996e-08 to 7.659129e-08, Expected state = one, Actual state = u
-	From 8.500000e-08 to 8.500595e-08, Expected state = zero, Actual state = one
-	From 8.500595e-08 to 8.536325e-08, Expected state = zero, Actual state = u
-	From 9.500000e-08 to 9.511713e-08, Expected state = one, Actual state = u
-	From 9.539778e-08 to 9.645302e-08, Expected state = one, Actual state = u
-****VectorCheck of logic state for p9:	Number of total vector checks				= 10
-	Number of X's matched correctly				= 0
-	Number of Zero's matched correctly			= 0
-	Number of One's matched correctly			= 2
-	Number of Z's matched correctly				= 0
-	Number of total states matched correctly	= 2
-	Number of total errors						= 18
-	From 1.500000e-08 to 1.517569e-08, Expected state = one, Actual state = zero
-	From 1.517569e-08 to 1.544670e-08, Expected state = one, Actual state = u
-	From 2.500000e-08 to 2.686127e-08, Expected state = one, Actual state = zero
-	From 2.686127e-08 to 2.713003e-08, Expected state = one, Actual state = u
-	From 3.500000e-08 to 3.579201e-08, Expected state = zero, Actual state = one
-	From 3.579201e-08 to 3.614781e-08, Expected state = zero, Actual state = u
-	From 5.500000e-08 to 5.722934e-08, Expected state = zero, Actual state = one
-	From 5.722934e-08 to 5.758497e-08, Expected state = zero, Actual state = u
-	From 6.500000e-08 to 6.527449e-08, Expected state = zero, Actual state = one
-	From 6.527449e-08 to 6.563673e-08, Expected state = zero, Actual state = u
-	From 7.518573e-08 to 7.554851e-08, Expected state = one, Actual state = u
-	From 7.554851e-08 to 7.691547e-08, Expected state = one, Actual state = zero
-	From 7.691547e-08 to 7.718729e-08, Expected state = one, Actual state = u
-	From 8.504627e-08 to 8.533059e-08, Expected state = zero, Actual state = u
-	From 9.500000e-08 to 9.542586e-08, Expected state = one, Actual state = zero
-	From 9.542586e-08 to 9.615515e-08, Expected state = one, Actual state = u
-	From 9.615515e-08 to 9.685027e-08, Expected state = one, Actual state = zero
-	From 9.685027e-08 to 9.712436e-08, Expected state = one, Actual state = u
-****VectorCheck of logic state for p10:	Number of total vector checks				= 10
-	Number of X's matched correctly				= 0
-	Number of Zero's matched correctly			= 0
-	Number of One's matched correctly			= 1
-	Number of Z's matched correctly				= 0
-	Number of total states matched correctly	= 1
-	Number of total errors						= 19
-	From 1.500000e-08 to 1.577850e-08, Expected state = one, Actual state = zero
-	From 1.577850e-08 to 1.604840e-08, Expected state = one, Actual state = u
-	From 2.500000e-08 to 2.745982e-08, Expected state = one, Actual state = zero
-	From 2.745982e-08 to 2.772982e-08, Expected state = one, Actual state = u
-	From 3.500000e-08 to 3.623155e-08, Expected state = zero, Actual state = one
-	From 3.623155e-08 to 3.658727e-08, Expected state = zero, Actual state = u
-	From 4.500000e-08 to 4.517250e-08, Expected state = one, Actual state = zero
-	From 4.517250e-08 to 4.542695e-08, Expected state = one, Actual state = u
-	From 5.500000e-08 to 5.766786e-08, Expected state = zero, Actual state = one
-	From 5.766786e-08 to 5.802367e-08, Expected state = zero, Actual state = u
-	From 6.500000e-08 to 6.573668e-08, Expected state = zero, Actual state = one
-	From 6.573668e-08 to 6.609315e-08, Expected state = zero, Actual state = u
-	From 7.500000e-08 to 7.751389e-08, Expected state = one, Actual state = zero
-	From 7.751389e-08 to 7.778365e-08, Expected state = one, Actual state = u
-	From 8.500000e-08 to 8.501869e-08, Expected state = zero, Actual state = u
-	From 9.500000e-08 to 9.613035e-08, Expected state = one, Actual state = zero
-	From 9.613035e-08 to 9.621565e-08, Expected state = one, Actual state = u
-	From 9.621565e-08 to 9.745958e-08, Expected state = one, Actual state = zero
-	From 9.745958e-08 to 9.773135e-08, Expected state = one, Actual state = u
-****VectorCheck of logic state for p11:	Number of total vector checks				= 10
-	Number of X's matched correctly				= 0
-	Number of Zero's matched correctly			= 0
-	Number of One's matched correctly			= 2
-	Number of Z's matched correctly				= 0
-	Number of total states matched correctly	= 2
-	Number of total errors						= 20
-	From 1.500000e-08 to 1.527939e-08, Expected state = one, Actual state = u
-	From 1.527939e-08 to 1.637419e-08, Expected state = one, Actual state = zero
-	From 1.637419e-08 to 1.664395e-08, Expected state = one, Actual state = u
-	From 2.500000e-08 to 2.805356e-08, Expected state = one, Actual state = zero
-	From 2.805356e-08 to 2.832327e-08, Expected state = one, Actual state = u
-	From 3.500000e-08 to 3.666933e-08, Expected state = zero, Actual state = one
-	From 3.666933e-08 to 3.702493e-08, Expected state = zero, Actual state = u
-	From 5.500000e-08 to 5.810480e-08, Expected state = zero, Actual state = one
-	From 5.810480e-08 to 5.846024e-08, Expected state = zero, Actual state = u
-	From 6.500000e-08 to 6.528626e-08, Expected state = zero, Actual state = u
-	From 6.528626e-08 to 6.617335e-08, Expected state = zero, Actual state = one
-	From 6.617335e-08 to 6.652953e-08, Expected state = zero, Actual state = u
-	From 7.500000e-08 to 7.562612e-08, Expected state = one, Actual state = zero
-	From 7.562612e-08 to 7.611273e-08, Expected state = one, Actual state = u
-	From 7.611273e-08 to 7.810673e-08, Expected state = one, Actual state = zero
-	From 7.810673e-08 to 7.837563e-08, Expected state = one, Actual state = u
-	From 8.500000e-08 to 8.510117e-08, Expected state = zero, Actual state = one
-	From 8.510117e-08 to 8.545793e-08, Expected state = zero, Actual state = u
-	From 9.500000e-08 to 9.806396e-08, Expected state = one, Actual state = zero
-	From 9.806396e-08 to 9.833177e-08, Expected state = one, Actual state = u
-****VectorCheck of logic state for p12:	Number of total vector checks				= 10
-	Number of X's matched correctly				= 0
-	Number of Zero's matched correctly			= 0
-	Number of One's matched correctly			= 2
-	Number of Z's matched correctly				= 0
-	Number of total states matched correctly	= 2
-	Number of total errors						= 18
-	From 1.536238e-08 to 1.571881e-08, Expected state = one, Actual state = u
-	From 1.571881e-08 to 1.696296e-08, Expected state = one, Actual state = zero
-	From 1.696296e-08 to 1.723181e-08, Expected state = one, Actual state = u
-	From 2.500000e-08 to 2.864096e-08, Expected state = one, Actual state = zero
-	From 2.864096e-08 to 2.891003e-08, Expected state = one, Actual state = u
-	From 3.500000e-08 to 3.710481e-08, Expected state = zero, Actual state = one
-	From 3.710481e-08 to 3.746032e-08, Expected state = zero, Actual state = u
-	From 5.500000e-08 to 5.854159e-08, Expected state = zero, Actual state = one
-	From 5.854159e-08 to 5.889711e-08, Expected state = zero, Actual state = u
-	From 6.557563e-08 to 6.584373e-08, Expected state = zero, Actual state = u
-	From 6.584373e-08 to 6.660729e-08, Expected state = zero, Actual state = one
-	From 6.660729e-08 to 6.696275e-08, Expected state = zero, Actual state = u
-	From 7.500000e-08 to 7.869379e-08, Expected state = one, Actual state = zero
-	From 7.869379e-08 to 7.896348e-08, Expected state = one, Actual state = u
-	From 8.500000e-08 to 8.553870e-08, Expected state = zero, Actual state = one
-	From 8.553870e-08 to 8.589412e-08, Expected state = zero, Actual state = u
-	From 9.500000e-08 to 9.865228e-08, Expected state = one, Actual state = zero
-	From 9.865228e-08 to 9.891977e-08, Expected state = one, Actual state = u
-****VectorCheck of logic state for p13:	Number of total vector checks				= 10
-	Number of X's matched correctly				= 0
-	Number of Zero's matched correctly			= 0
-	Number of One's matched correctly			= 1
-	Number of Z's matched correctly				= 0
-	Number of total states matched correctly	= 1
-	Number of total errors						= 17
-	From 1.580112e-08 to 1.615763e-08, Expected state = one, Actual state = u
-	From 1.615763e-08 to 1.755093e-08, Expected state = one, Actual state = zero
-	From 1.755093e-08 to 1.782127e-08, Expected state = one, Actual state = u
-	From 2.500000e-08 to 2.522547e-08, Expected state = one, Actual state = u
-	From 2.522547e-08 to 2.900000e-08, Expected state = one, Actual state = zero
-	From 3.500000e-08 to 3.753951e-08, Expected state = zero, Actual state = one
-	From 3.753951e-08 to 3.789503e-08, Expected state = zero, Actual state = u
-	From 4.500000e-08 to 4.540116e-08, Expected state = zero, Actual state = one
-	From 4.540116e-08 to 4.556696e-08, Expected state = zero, Actual state = u
-	From 5.500000e-08 to 5.900000e-08, Expected state = one, Actual state = zero
-	From 6.627446e-08 to 6.643864e-08, Expected state = one, Actual state = u
-	From 6.643864e-08 to 6.710469e-08, Expected state = one, Actual state = zero
-	From 6.710469e-08 to 6.735731e-08, Expected state = one, Actual state = u
-	From 7.500000e-08 to 7.900000e-08, Expected state = zero, Actual state = one
-	From 8.500000e-08 to 8.603766e-08, Expected state = one, Actual state = zero
-	From 8.603766e-08 to 8.629235e-08, Expected state = one, Actual state = u
-	From 9.500000e-08 to 9.900000e-08, Expected state = zero, Actual state = one
-****VectorCheck of logic state for p14:	Number of total vector checks				= 10
-	Number of X's matched correctly				= 0
-	Number of Zero's matched correctly			= 1
-	Number of One's matched correctly			= 6
-	Number of Z's matched correctly				= 0
-	Number of total states matched correctly	= 7
-	Number of total errors						= 7
-	From 1.623538e-08 to 1.659140e-08, Expected state = one, Actual state = u
-	From 1.659140e-08 to 1.813538e-08, Expected state = one, Actual state = zero
-	From 1.813538e-08 to 1.840440e-08, Expected state = one, Actual state = u
-	From 2.530302e-08 to 2.565851e-08, Expected state = one, Actual state = u
-	From 2.565851e-08 to 2.900000e-08, Expected state = one, Actual state = zero
-	From 3.500000e-08 to 3.797268e-08, Expected state = zero, Actual state = one
-	From 3.797268e-08 to 3.832757e-08, Expected state = zero, Actual state = u
-****VectorCheck of logic state for p15:	Number of total vector checks				= 10
-	Number of X's matched correctly				= 0
-	Number of Zero's matched correctly			= 1
 	Number of One's matched correctly			= 5
 	Number of Z's matched correctly				= 0
-	Number of total states matched correctly	= 6
-	Number of total errors						= 8
-	From 1.665508e-08 to 1.699647e-08, Expected state = one, Actual state = u
-	From 1.699647e-08 to 1.867997e-08, Expected state = one, Actual state = zero
-	From 1.867997e-08 to 1.894751e-08, Expected state = one, Actual state = u
-	From 2.572267e-08 to 2.606440e-08, Expected state = one, Actual state = u
-	From 2.606440e-08 to 2.900000e-08, Expected state = one, Actual state = zero
-	From 3.500000e-08 to 3.839165e-08, Expected state = zero, Actual state = one
-	From 3.839165e-08 to 3.873318e-08, Expected state = zero, Actual state = u
-	From 4.500000e-08 to 4.513203e-08, Expected state = one, Actual state = u
+	Number of total states matched correctly	= 10
+	Number of total errors						= 0
+****VectorCheck of logic state for p8: All good!
+	Number of total vector checks				= 10
+	Number of X's matched correctly				= 0
+	Number of Zero's matched correctly			= 4
+	Number of One's matched correctly			= 6
+	Number of Z's matched correctly				= 0
+	Number of total states matched correctly	= 10
+	Number of total errors						= 0
+****VectorCheck of logic state for p9: All good!
+	Number of total vector checks				= 10
+	Number of X's matched correctly				= 0
+	Number of Zero's matched correctly			= 4
+	Number of One's matched correctly			= 6
+	Number of Z's matched correctly				= 0
+	Number of total states matched correctly	= 10
+	Number of total errors						= 0
+****VectorCheck of logic state for p10: All good!
+	Number of total vector checks				= 10
+	Number of X's matched correctly				= 0
+	Number of Zero's matched correctly			= 4
+	Number of One's matched correctly			= 6
+	Number of Z's matched correctly				= 0
+	Number of total states matched correctly	= 10
+	Number of total errors						= 0
+****VectorCheck of logic state for p11: All good!
+	Number of total vector checks				= 10
+	Number of X's matched correctly				= 0
+	Number of Zero's matched correctly			= 4
+	Number of One's matched correctly			= 6
+	Number of Z's matched correctly				= 0
+	Number of total states matched correctly	= 10
+	Number of total errors						= 0
+****VectorCheck of logic state for p12: All good!
+	Number of total vector checks				= 10
+	Number of X's matched correctly				= 0
+	Number of Zero's matched correctly			= 4
+	Number of One's matched correctly			= 6
+	Number of Z's matched correctly				= 0
+	Number of total states matched correctly	= 10
+	Number of total errors						= 0
+****VectorCheck of logic state for p13: All good!
+	Number of total vector checks				= 10
+	Number of X's matched correctly				= 0
+	Number of Zero's matched correctly			= 4
+	Number of One's matched correctly			= 6
+	Number of Z's matched correctly				= 0
+	Number of total states matched correctly	= 10
+	Number of total errors						= 0
+****VectorCheck of logic state for p14: All good!
+	Number of total vector checks				= 10
+	Number of X's matched correctly				= 0
+	Number of Zero's matched correctly			= 2
+	Number of One's matched correctly			= 8
+	Number of Z's matched correctly				= 0
+	Number of total states matched correctly	= 10
+	Number of total errors						= 0
+****VectorCheck of logic state for p15: All good!
+	Number of total vector checks				= 10
+	Number of X's matched correctly				= 0
+	Number of Zero's matched correctly			= 2
+	Number of One's matched correctly			= 8
+	Number of Z's matched correctly				= 0
+	Number of total states matched correctly	= 10
+	Number of total errors						= 0
