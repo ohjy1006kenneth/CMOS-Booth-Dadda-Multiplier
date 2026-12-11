@@ -45,7 +45,7 @@ if len(pts)>=2:
     xs=[p[1] for p in pts]; ys=[p[2] for p in pts]
     ax.plot(xs,ys,color=BLUE,lw=2,marker='o',ms=6,markeredgecolor='white',markeredgewidth=1.5)
     for v,d,e in pts: ax.annotate(f'{v:.1f} V',(d,e),textcoords='offset points',xytext=(6,4),fontsize=8,color=TXT)
-    ax.set_xlabel('delay (ns)'); ax.set_ylabel('energy per operation (fJ)')
+    ax.set_xlabel('worst-case delay (ns)'); ax.set_ylabel('energy of that transition (fJ)')
     ax.axvline(3,color='#cccccc',ls='--',lw=1); ax.text(3,max(ys)*0.98,' 3 ns limit',color=SEC,fontsize=8,va='top')
     for s in ('top','right'): ax.spines[s].set_visible(False)
     ax.set_ylim(0,max(ys)*1.15)
