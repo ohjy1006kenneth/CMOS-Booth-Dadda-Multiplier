@@ -1,0 +1,10 @@
+== MULT8: 0 texts
+  shape layers (layer, datatype): count
+    (7, 0): 263
+    (9, 0): 179
+    (11, 0): 173
+    (31, 0): 248
+    (33, 0): 97
+    (35, 0): 8
+    (38, 0): 1
+== text count per structure: {'XOR2': 5, 'BUFX4': 4, 'INV': 4, 'NAND2': 5, 'AND2': 5, 'ENC': 8, 'AOI22': 7, 'XNOR2': 5, 'PPBIT': 8, 'PPROW': 22, 'HA': 6, 'FA': 7, 'DADDA': 62, 'RCA': 47, 'INV_0': 4}

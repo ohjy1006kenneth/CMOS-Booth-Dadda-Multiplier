@@ -1,0 +1,28 @@
+			*****************************************************
+			**                                                 **
+			**                L V S  R E P O R T               **
+			**                                                 **
+			*****************************************************
+
+
+Report File Name         : /home/ecegridfs/a/559mg109/simulation/pv_check/convpin/MULT8.lvs.rep
+ERC Summary File         : /home/ecegridfs/a/559mg109/simulation/pv_check/convpin/MULT8.erc.sum
+LVS Comparison Report    : /home/ecegridfs/a/559mg109/simulation/pv_check/convpin/MULT8.lvs.rep.cls
+LVS Softchk Report       : MULT8.softchk
+Layout Name              : /home/ecegridfs/a/559mg109/simulation/pv_check/convpin/MULT8.gds ("MULT8")
+User Name                : 559mg109
+Creation Time            : Fri Dec 11 01:06:27 2026
+Current directory        : /home/ecegridfs/a/559mg109/simulation/pv_check/convpin
+PVS Version              : 23.11-s036 Wed Jan 17 18:11:41 PST 2024
+
+
+			*****************************************************
+			**                                                 **
+			**            D E V E X T  R E P O R T             **
+			**                                                 **
+			*****************************************************
+
+
+    LVS_SOFTCHK psubstrate -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK nwell_conn -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK Nburied -TYPE CONTACT   Total Result        0 (       0)

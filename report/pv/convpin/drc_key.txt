@@ -1,0 +1,2 @@
+/home/ecegridfs/a/559mg109/simulation/pv_check/convpin/drc_run.txt:Total DRC Results                 : 0 (0)
+/home/ecegridfs/a/559mg109/simulation/pv_check/convpin/MULT8.drc.sum:Total DRC Results                 : 0 (0)
