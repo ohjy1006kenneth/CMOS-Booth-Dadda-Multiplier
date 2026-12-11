@@ -280,7 +280,7 @@ The schematic follows the same hierarchy as the layout: leaf cells, then ENC, PP
 
 \paragraph{Spectre simulation.} The schematic was simulated in Spectre with 4,096 representative operand pairs and 291 additional timing vectors. Coverage includes signed boundaries, zero, mixed signs and alternating bit patterns. All 4,387 vectors passed (70,192 bit checks, 0 errors). The extracted layout was simulated with 256 representative vectors that cover every feasible Booth recoding pattern at each encoder; all passed (4,096 bit checks, 0 errors).
 
-\paragraph{Checks during the timing runs.} Every Spectre run used for timing and energy in Sections~\ref{sec:timing} and~\ref{sec:vdd} also checks all 16 outputs against the expected product at the end of each 10\,ns vector, with output thresholds at 20\% and 80\% of VDD. All of these checks passed, including those at 0.7\,V (Table~\ref{tab:verif}).
+\paragraph{Checks during the timing runs.} Every Spectre run used for timing and energy in Sections~\ref{sec:timing} and~\ref{sec:vdd} also checks all 16 outputs against the expected product in the second half of each vector period, with output thresholds at 20\% and 80\% of VDD. All of these checks passed, including those at 0.7\,V (Table~\ref{tab:verif}).
 
 \begin{table}[htbp]
 \centering
