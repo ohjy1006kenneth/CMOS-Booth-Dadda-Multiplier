@@ -19,17 +19,3 @@ procedure(m8Layout(m8Cell m8Wd m8Ht)
       printf("m8Layout %s window %L stopLevel %L -> %L\n" m8Cell m8W m8W~>stopLevel m8Ok))
     m8W))
 
-; Command poller: every 2 s, if report/cap/cmd.il exists it is renamed and loaded.
-; Lets the terminal send SKILL to this Virtuoso session:  cp x.il ~/final/report/cap/cmd.il
-procedure(m8Poll()
-  let((m8F m8G)
-    m8F = strcat(getShellEnvVar("HOME") "/final/report/cap/cmd.il")
-    m8G = strcat(m8F ".run")
-    when(isFile(m8F)
-      errset(sh(sprintf(nil "mv -f %s %s" m8F m8G)))
-      printf("m8Poll: loading %s\n" m8G)
-      errset(load(m8G) t))
-    when(m8PollOn hiRegTimer("m8Poll()" 20))))
-m8PollOn = t
-hiRegTimer("m8Poll()" 20)
-printf("cap.il loaded, poller on\n")
