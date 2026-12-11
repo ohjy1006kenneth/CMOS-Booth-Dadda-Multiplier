@@ -1,0 +1,18 @@
+LVS_REPORT_MAX 50 -mismatched_net_limit 100;
+    FLEXnet ERROR(-5, 0, 0): No such feature exists.
+[WARN] Neither hcell nor -automatch option is specified.
+       PATTERN_MATCH: Cumulative Time CPU =        0(s) REAL =        0(s)
+Total ERC Results                 : 0 (0)
+Netlist Extraction Finished Normally. Fri Dec 11 01:02:30 2026
+Check expand on pin error (0s)
+Cell comparison output format:
+   1374 insts vs 1374 insts . . . . . . . . . . . . . . . . . . .  (0s)-mismatch
+Extraction Run Summary
+    # Run Result             : MISMATCH                                                          #
+    # Run Summary            : [ERROR] Connectivity Mismatches                                   #
+    #                        : [ERROR] Pin Mismatches                                            #
+    #                        : [INFO]  ERC Results: Empty                                        #
+    #                        : [INFO]  Extraction Clean                                          #
+    # Extraction Report File : MULT8.lvs.rep                                                     #
+    # Comparison Report File : /home/ecegridfs/a/559mg109/simulation/pv_check/MULT8.lvs.rep.cls  #
+PVS Comparison Finished. Fri Dec 11 01:02:31 2026
