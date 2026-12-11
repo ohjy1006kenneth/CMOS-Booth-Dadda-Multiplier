@@ -320,11 +320,19 @@ Adjacent cells were spaced or merged so that implant layers either overlap at eq
 \item Parasitic extraction: Quantus coupled RC extraction; the extracted view was used for all post-layout simulations.
 \end{itemize}
 
-DRC and LVS were first run from the PVS GUI. For this report both were repeated from the command line on the final layout (Figure~\ref{fig:drclvs}). The top-level pins of MULT8 are small Metal1 pin shapes without text labels. The GUI run accepted these pins, but a streamed GDS carries no pin names, so for the command-line run a text label was placed at the centre of each of the 34 pins on Metal1 before DRC and LVS. Without the labels the command-line LVS finds no layout pins and reports a mismatch.
+DRC and LVS were run with PVS on every level of the hierarchy. Figures~\ref{fig:pv:ENC}--\ref{fig:pv:MULT8} show the layout of each block together with its DRC and LVS results.
 
 \figslot{fig_layout.png}{MULT8 layout (\LayoutW\,$\mu$m $\times$ \LayoutH\,$\mu$m). The four encoders and partial-product rows are at the upper left, the two Dadda rows below them, and the 16-bit RCA along the bottom edge.}{fig:layout}
 
-\figslot{fig_drc_lvs.png}{Key lines of the PVS DRC summary and LVS comparison report for MULT8.}{fig:drclvs}
+\figslot{pv_ENC.png}{Layout, DRC and LVS results of the Booth encoder (ENC).}{fig:pv:ENC}
+
+\figslot{pv_PPROW.png}{Layout, DRC and LVS results of the partial-product row (PPROW).}{fig:pv:PPROW}
+
+\figslot{pv_DADDA.png}{Layout, DRC and LVS results of the Dadda tree (DADDA).}{fig:pv:DADDA}
+
+\figslot{pv_RCA.png}{Layout, DRC and LVS results of the 16-bit ripple-carry adder (RCA).}{fig:pv:RCA}
+
+\figslot{pv_MULT8.png}{Layout, DRC and LVS results of the full multiplier (MULT8).}{fig:pv:MULT8}
 
 \subsection{Area}
 
