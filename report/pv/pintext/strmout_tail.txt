@@ -1,0 +1,17 @@
+	Layer Blockages:                        0
+	Area Halos:                             0
+	Markers:                                0
+	Rows:                                   0
+	Stitch:                                 0
+	Standard Vias                           988
+	Custom Vias:                            0
+	CdsGen Vias:                            0
+	Pathsegs:                               1190
+	Text:                                   199
+	TextDisplay:                            0
+	Cells:                                  89
+
+Elapsed Time: 0.4s   User Time: 0.2s   CPU Time: 0.1s   Peak VM: 39548KB
+INFO (XSTRM-234): Translation completed. '0' error(s) and '1' warning(s) found.
+WARNING (XSTRM-145): The structure name 'INV' has been changed to 'INV_0' by the translator. This could be because multiple cells with the same cell name exist in different libraries, the same cell name has been mapped to multiple cell names, or the cell name length is greater than the '32' that was specified using the '-respectGDSIINameLimit' or '-gdsCellNameLength' option.
+INFO (XSTRM-234): Translation completed. '0' error(s) and '1' warning(s) found.

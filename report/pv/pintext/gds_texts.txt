@@ -1,0 +1,44 @@
+== MULT8: 34 texts
+  a0           layer 7 texttype 0 at (45690, 23160)
+  a1           layer 7 texttype 0 at (50570, 23100)
+  a2           layer 7 texttype 0 at (55420, 23100)
+  a3           layer 7 texttype 0 at (60210, 30790)
+  a4           layer 7 texttype 0 at (65150, 23100)
+  a5           layer 7 texttype 0 at (70010, 23100)
+  a6           layer 7 texttype 0 at (74780, 30790)
+  a7           layer 7 texttype 0 at (79630, 30790)
+  b0           layer 7 texttype 0 at (8920, 46040)
+  b1           layer 7 texttype 0 at (12070, 38350)
+  b2           layer 7 texttype 0 at (8960, 38350)
+  b3           layer 7 texttype 0 at (12070, 31220)
+  b4           layer 7 texttype 0 at (8980, 31220)
+  b5           layer 7 texttype 0 at (12070, 23550)
+  b6           layer 7 texttype 0 at (8970, 23550)
+  b7           layer 7 texttype 0 at (5050, 23570)
+  p0           layer 7 texttype 0 at (5250, 4250)
+  p1           layer 7 texttype 0 at (11200, 4250)
+  p10          layer 7 texttype 0 at (113820, 3950)
+  p11          layer 7 texttype 0 at (125280, 3940)
+  p12          layer 7 texttype 0 at (136740, 3960)
+  p13          layer 7 texttype 0 at (148200, 3960)
+  p14          layer 7 texttype 0 at (159660, 3950)
+  p15          layer 7 texttype 0 at (166190, 4090)
+  p2           layer 7 texttype 0 at (22140, 3950)
+  p3           layer 7 texttype 0 at (33600, 3950)
+  p4           layer 7 texttype 0 at (45060, 3930)
+  p5           layer 7 texttype 0 at (56520, 3950)
+  p6           layer 7 texttype 0 at (67980, 3960)
+  p7           layer 7 texttype 0 at (79440, 3950)
+  p8           layer 7 texttype 0 at (90900, 3950)
+  p9           layer 7 texttype 0 at (102360, 3950)
+  vdd          layer 7 texttype 0 at (1060, 11780)
+  vss          layer 7 texttype 0 at (91020, 28220)
+  shape layers (layer, datatype): count
+    (7, 0): 263
+    (9, 0): 179
+    (11, 0): 173
+    (31, 0): 248
+    (33, 0): 97
+    (35, 0): 8
+    (38, 0): 1
+== text count per structure: {'XOR2': 5, 'BUFX4': 4, 'INV': 4, 'NAND2': 5, 'AND2': 5, 'ENC': 8, 'AOI22': 7, 'XNOR2': 5, 'PPBIT': 8, 'PPROW': 22, 'HA': 6, 'FA': 7, 'DADDA': 62, 'RCA': 47, 'INV_0': 4, 'MULT8': 34}
