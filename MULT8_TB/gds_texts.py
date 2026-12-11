@@ -36,6 +36,6 @@ for s in names:
         print(f'  {S:12s} layer {L} texttype {D} at {XY}')
     if s == top:
         print('  shape layers (layer, datatype): count')
-        for k, v in sorted(shapes[s].items()): print(f'    {k}: {v}')
+        for k, v in sorted(shapes.get(s, Counter()).items()): print(f'    {k}: {v}')
 if top:
     print('== text count per structure:', {k: len(v) for k, v in texts.items() if v})
