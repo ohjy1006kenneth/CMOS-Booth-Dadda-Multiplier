@@ -1,0 +1,120 @@
+##############################################################################################################
+#####  
+#####                                         PVS LVS COMPARISON
+#####  
+#####  Version                       :   23.11-s036
+#####  NVN Run Start                 :   Fri Dec 11 01:05:45 2026
+#####  ERC Summary File              :   MULT8.erc.sum
+#####  Extraction Report File        :   MULT8.lvs.rep
+#####  Comparison Report File        :   /home/ecegridfs/a/559mg109/simulation/pv_check/plain/MULT8.lvs.rep.cls
+#####  Top Cell                      :   MULT8  <vs>  MULT8
+#####  
+#####                                :      @     @
+#####                                :       @   @ 
+#####                                :        @ @  
+#####  Run Result                    :     MISMATCH
+#####                                :        @ @  
+#####                                :       @   @ 
+#####                                :      @     @
+#####  
+#####  Run Summary                   :   [ERROR] Connectivity Mismatches
+#####                                :   [ERROR] Pin Mismatches
+#####                                :   [INFO]  ERC Results: Empty
+#####                                :   [INFO]  Extraction Clean
+#####  
+#####  Layout Design                 :   /home/ecegridfs/a/559mg109/simulation/pv_check/plain/MULT8.gds (gdsii)
+#####  Layout File                   :   svdb/MULT8.net (cdl)
+#####  Schematic File                :   /home/ecegridfs/a/559mg109/simulation/pv_check/plain/MULT8.cdl (cdl)
+#####  Rules File                    :   /package/eda/cadence/gpdk045/gpdk045_v_6_0/pvs/pvlLVS.rul
+#####  Pin Swap File                 :   MULT8.lvs.rep.cps
+#####  
+#####  Extraction CPU Time           :   0h 0m 1s - (1s)
+#####  Extraction Exec Time          :   0h 0m 1s - (1s)
+#####  Extraction Peak Memory Usage  :   31.00MB
+#####  NVN CPU Time                  :   0h 0m 0s - (0s)                 
+#####  NVN Exec Time                 :   0h 0m 0s - (0s)                 
+#####  NVN Peak Memory Usage         :   260.84MB
+#####  LVS Total CPU Time            :   0h 0m 1s - (1s)                 
+#####  LVS Total Exec Time           :   0h 0m 1s - (1s)                 
+#####  LVS Total Peak Memory Usage   :   260.84MB
+#####  
+##############################################################################################################
+
+
+##############################################################################################################
+#
+#                                            CELL MATCH STATISTICS                                            
+#
+##############################################################################################################
+
+Cell Statistic Descriptions                  | Count
+---------------------------------------------+----------
+Cells matched                                |         0
+Cells expanded                               |         0
+Cells not run                                |         0
+Cells which mismatch                         |         1
+---------------------------------------------+----------
+Total                                        |         1
+
+
+Cell Statistic Detail                        | Count
+---------------------------------------------+----------
+Cells with parameter mismatches              |         0
+Cells with mismatched instance subtypes      |         0
+Cells that have been blackboxed              |         0
+
+
+##############################################################################################################
+#
+#                                             CELL MATCH SUMMARY                                              
+#
+##############################################################################################################
+
+          |     Initial Pins     |     Compare Pins     |              | 
+Cell      |   lay    :    sch    |   lay    :    sch    | Status       | Detail
+----------+----------+-----------+----------+-----------+--------------+-------------------
+MULT8     |       *0 :        34 |       *0 :        34 | mismatch     | pin mismatches
+
+
+##############################################################################################################
+#
+#                                                  LVS RULES                                                  
+#
+##############################################################################################################
+
+Command Line LVS Rule Values
+----------------------------
+
+    layout_primary                          MULT8 {-top_cell MULT8}
+    schematic_primary                       MULT8 {-source_top_cell MULT8}
+
+LVS Rules Given in the Rules File
+---------------------------------
+
+    layout_path                             /home/ecegridfs/a/559mg109/simulation/pv_check/plain/MULT8.gds
+    layout_format                           gdsii
+    schematic_path                          /home/ecegridfs/a/559mg109/simulation/pv_check/plain/MULT8.cdl
+    schematic_format                        cdl
+    lvs_netlist                             yes -allow_inconsistent_model
+                                             
+    lvs_ignore_ports                        no  
+    lvs_filter_option                       AG RC RE RG -source_layout
+    lvs_reduce_device                       C ( g45cmim ) -parallel yes ...
+    lvs_check_property                      MN ( g45n1svt ) l l -tolerance 0
+    lvs_check_property                      MN ( g45n1svt ) w w -tolerance 0
+    lvs_check_property                      MN ( g45n1hvt ) l l -tolerance 0
+    lvs_check_property                      MN ( g45n1hvt ) w w -tolerance 0
+    lvs_check_property                      MN ( g45n1lvt ) l l -tolerance 0
+    lvs_check_property                      MN ( g45n1lvt ) w w -tolerance 0
+    lvs_check_property                      MN ( g45n1nvt ) l l -tolerance 0
+    lvs_check_property                      MN ( g45n1nvt ) w w -tolerance 0
+    lvs_check_property                      MN ( g45n2svt ) l l -tolerance 0
+    lvs_check_property                      MN ( g45n2svt ) w w -tolerance 0
+    lvs_check_property                      MN ( g45n2nvt ) l l -tolerance 0
+    lvs_check_property                      MN ( g45n2nvt ) w w -tolerance 0
+    lvs_check_property                      MN ( g45ncap1 ) l l -tolerance 0
+    lvs_check_property                      MN ( g45ncap1 ) w w -tolerance 0
+    lvs_check_property                      MN ( g45ncap2 ) l l -tolerance 0
+    lvs_check_property                      MN ( g45ncap2 ) w w -tolerance 0
+    lvs_check_property                      MP ( g45p1svt ) l l -tolerance 0
+    lvs_check_property                      MP ( g45p1svt ) w w -tolerance 0
