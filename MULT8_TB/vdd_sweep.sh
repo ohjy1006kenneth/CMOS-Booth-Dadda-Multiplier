@@ -7,10 +7,12 @@
 # Usage (from a Cadence shell):  bash MULT8_TB/vdd_sweep.sh
 #   VDDS="1.1 0.9"  bash MULT8_TB/vdd_sweep.sh     # subset of voltages
 #   VIEW=schematic  bash MULT8_TB/vdd_sweep.sh     # pre-layout instead of post-layout
+#   INTERVAL=40 VDDS=0.7 bash MULT8_TB/vdd_sweep.sh # longer vector period for slow low-VDD runs
 set -uo pipefail
 TB="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 ROOT="$(cd "$TB/.." && pwd)"
 VDDS="${VDDS:-1.1 1.0 0.9 0.8 0.7}"
+INTERVAL="${INTERVAL:-10}"        # ns per vector; outputs are checked from INTERVAL/2
 VIEW="${VIEW:-config}"            # config = post-layout (MULT8 bound to av_extracted)
 MODEL="/package/eda/cadence/gpdk045/gpdk045_v_6_0/gpdk045/../models/spectre/gpdk045.scs"
 SIMROOT="${SIMROOT:-$HOME/simulation/vdd_sweep}"
@@ -28,9 +30,9 @@ for V in $VDDS; do
 
   # 1. Vectors at this VDD (generate_vectors.py always writes MULT8_TB/input.vec).
   args=(); for t in "${TRANSITIONS[@]}"; do args+=(--transition $t); done
-  python3 "$TB/generate_vectors.py" --mode worst --vdd "$V" "${args[@]}" > "$OUT/gen.txt" 2>&1 || { log "vector generation failed"; cat "$OUT/gen.txt"; continue; }
+  python3 "$TB/generate_vectors.py" --mode worst --vdd "$V" --interval-ns "$INTERVAL" "${args[@]}" > "$OUT/gen.txt" 2>&1 || { log "vector generation failed"; cat "$OUT/gen.txt"; continue; }
   cp "$TB/input.vec" "$RUN/input.vec"; cp "$TB/input.vec" "$OUT/input.vec"
-  NROWS=$(grep -c '^[0-9]' "$RUN/input.vec"); STOP=$((NROWS * 10))
+  NROWS=$(grep -c '^[0-9]' "$RUN/input.vec"); STOP=$((NROWS * INTERVAL))
 
   # 2. Netlist with OCEAN (same testbench, config and model section as Maestro).
   cat > "$RUN/net.ocn" <<EOF

@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Combine run_ppa.sh delays with supply-current energy for one VDD sweep point.
 
-Energy per transition uses the same window as the Maestro expression
-integ(-VDD * IT("/V0/PLUS"), t - 0.1 ns, t + 9.9 ns) for an input change at t.
+Energy per transition integrates -VDD * IT("/V0/PLUS") over one vector period,
+from t - 0.1 ns to t + T - 0.1 ns for an input change at t (T = 10 ns gives the
+Maestro expression integ(..., t - 0.1 ns, t + 9.9 ns)).
 
   sweep_analyze.py OUTDIR VDD        one sweep point -> summary.csv
   sweep_analyze.py --collect ROOT    table over all sweep points
@@ -43,10 +44,12 @@ def one(out, vdd):
     t = y = None
     if wave.exists() and wave.stat().st_size > 20:
         t, y = load_wave(wave)
+    times = [float(l.split()[0]) for l in open(out/'input.vec') if l[:1].isdigit()]
+    period = (times[1]-times[0])*1e-9 if len(times) > 1 else 10e-9
     res = []
     for r in rows:
         ts = float(r['time_ns'])*1e-9
-        e = '' if t is None else -vdd*integral(t, y, ts-0.1e-9, ts+9.9e-9)*1e15
+        e = '' if t is None else -vdd*integral(t, y, ts-0.1e-9, ts+period-0.1e-9)*1e15
         key = (int(r['a0']), int(r['b0']), int(r['a1']), int(r['b1']))
         res.append(dict(vdd=vdd, a0=key[0], b0=key[1], a1=key[2], b1=key[3], input=r['input'], output=r['output'],
                         delay_ns=float(r['delay_ns']), energy_fJ=e, named=int(key in NAMED)))
