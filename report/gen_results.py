@@ -29,13 +29,19 @@ vdds=[]
 for d in sorted(glob.glob(f'{SW}/config_*/summary.csv')):
     v=float(d.split('config_')[1].split('/')[0]); vdds.append((v,list(csv.DictReader(open(d)))))
 vdds.sort(reverse=True)
+def settle(tag):
+    f=f'{SW}/{tag}/settle.csv'
+    if not os.path.exists(f): return None
+    return max(csv.DictReader(open(f)),key=lambda x:float(x['settle_ns']))
 rows=[]; pts=[]
 for v,r in vdds:
     worst=max(r,key=lambda x:float(x['delay_ns']))
     e=float(worst['energy_fJ']) if worst['energy_fJ'] else None
     d=float(worst['delay_ns'])
     k=key(worst)
-    rows.append(f"{v:.1f} & {d:.3f} & {e:.1f} & {d*e:.1f} & {fmt_t(k)} \\\\" if e is not None else f"{v:.1f} & {d:.3f} & -- & -- & {fmt_t(k)} \\\\")
+    st=settle(f'config_{v:.1f}' if v!=1.0 else 'config_1.0')
+    sc=f"{float(st['settle_ns']):.3f}" if st else '--'
+    rows.append(f"{v:.1f} & {d:.3f} & {sc} & {e:.1f} & {d*e:.1f} & {fmt_t(k)} \\\\")
     if e is not None: pts.append((v,d,e))
 open(f'{OUT}/tab_vdd.tex','w').write('\n'.join(rows)+'\n')
 if len(pts)>=2:
@@ -44,11 +50,11 @@ if len(pts)>=2:
     fig,ax=plt.subplots(figsize=(4.2,3.0))
     xs=[p[1] for p in pts]; ys=[p[2] for p in pts]
     ax.plot(xs,ys,color=BLUE,lw=2,marker='o',ms=6,markeredgecolor='white',markeredgewidth=1.5)
-    for v,d,e in pts: ax.annotate(f'{v:.1f} V',(d,e),textcoords='offset points',xytext=(6,4),fontsize=8,color=TXT)
+    for v,d,e in pts: ax.annotate(f'{v:.1f} V',(d,e),textcoords='offset points',xytext=(7,2),fontsize=8,color=TXT)
     ax.set_xlabel('worst-case delay (ns)'); ax.set_ylabel('energy of that transition (fJ)')
-    ax.axvline(3,color='#cccccc',ls='--',lw=1); ax.text(3,max(ys)*0.98,' 3 ns limit',color=SEC,fontsize=8,va='top')
+    ax.axvline(3,color='#cccccc',ls='--',lw=1); ax.text(3.1,8,'3 ns limit',color=SEC,fontsize=8,va='bottom')
     for s in ('top','right'): ax.spines[s].set_visible(False)
-    ax.set_ylim(0,max(ys)*1.15)
+    ax.set_ylim(0,max(ys)*1.15); ax.set_xlim(right=max(xs)*1.1)
     fig.tight_layout(); fig.savefig(f'{OUT}/figs/fig_vdd_scaling.png',dpi=200)
 print(open(f'{OUT}/tab_candidates.tex').read()); print(open(f'{OUT}/tab_vdd.tex').read())
 
@@ -68,7 +74,16 @@ du=round(pd/3*100); eu=round(pem/1000*100)
 M['DelayUse']=str(du); M['EnergyUse']=str(eu); M['DelayMargin']=str(100-du); M['EnergyMargin']=str(100-eu)
 low=[(v,r) for v,r in vdds if abs(v-0.7)<1e-6]
 if low:
-    ld,le=worst(low[0][1]); M['PostLowDelay']=f"{ld:.3f}"; M['PostLowEnergy']=f"{le:.1f}"; M['LowEnergySaving']=str(round((1-le/pe)*100))
+    ld,le=worst(low[0][1]); M['PostLowDelay']=f"{ld:.3f}"; M['PostLowEnergy']=f"{le:.1f}"
+    wk=key(max(post,key=lambda x:float(x['delay_ns'])))
+    e07=[float(r['energy_fJ']) for r in low[0][1] if key(r)==wk][0]
+    M['LowEnergySaving']=str(round((1-e07/pe)*100)); M['LowEnergySame']=f"{e07:.1f}"
+    M['VsqSaving']=str(round((1-(0.7/1.1)**2)*100))
+for tag,name in [('config_1.1','SettleNom'),('config_0.9','SettleNine'),('config_1.0','SettleOne'),('schematic_1.1','SettlePre')]:
+    st=settle(tag)
+    if st: M[name]=f"{float(st['settle_ns']):.3f}"
+nine=[r for v,r in vdds if abs(v-0.9)<1e-6]
+if nine: M['NineDelay']=f"{worst(nine[0])[0]:.3f}"; M['NineEnergy']=f"{worst(nine[0])[1]:.1f}"; M['NineSaving']=str(round((1-worst(nine[0])[1]/pe)*100))
 with open(f'{OUT}/results.tex','w') as f:
     for k,v in M.items(): f.write(f"\\renewcommand{{\\{k}}}{{{v}}}\n")
 print(open(f'{OUT}/results.tex').read())
