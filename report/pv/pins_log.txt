@@ -1,3 +1,5 @@
+\o Loading caa.cxt 
+\o Loading amps.cxt 
 \o Loading adexl.cxt 
 \o Loading vdsil.cxt 
 \o Loading te.cxt 
@@ -10,7 +12,6 @@
 \o Loading msgHandler.cxt 
 \o Loading AMSOSS.cxt 
 \o Loading AMS.cxt 
-\# Memory report: using         469 MB, process size 2,100 MB at UTC 2026.12.11 06:09:09.326
 \o 	Loading gpdk045/gpdk045_PDKRegistrations.il ... done!
 \o 
 \o   *************************************************************           
@@ -26,15 +27,14 @@
 \o 
 \o done!
 \o Loaded gpdk045/libInit.il successfully!
-\e *Error* printf/fprintf: cannot send output to an input port - port:"/package/eda/cadence/gpdk045/gpdk045_v_6_0/gpdk045/../docs/VERSION"
-\e *Error* drain: cannot send output to an input port - port:"/package/eda/cadence/gpdk045/gpdk045_v_6_0/gpdk045/../docs/VERSION"
+\t t
 \p > 
 \i exit()
 \o 
 \# Lic Summary:
-\# [01:09:10.475107] Cdslmd servers: marina
-\# [01:09:10.475129] Feature usage summary:
-\# [01:09:10.475130] 111
-\# [01:09:10.475130] Virtuoso_Adv_Node_Framework
-\# Memory report: on exit            478 MB, process size 2,109 MB at UTC 2026.12.11 06:09:10.475
-\# Memory report: peak usage         478 MB, process size 2,109 MB
+\# [01:10:36.382937] Cdslmd servers: marina
+\# [01:10:36.382960] Feature usage summary:
+\# [01:10:36.382960] 111
+\# [01:10:36.382961] Virtuoso_Adv_Node_Framework
+\# Memory report: on exit            493 MB, process size 2,124 MB at UTC 2026.12.11 06:10:36.383
+\# Memory report: peak usage         493 MB, process size 2,124 MB
