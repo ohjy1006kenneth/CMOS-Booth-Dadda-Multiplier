@@ -1,0 +1,30 @@
+Total CPU Time        : 1(s)
+Total Real Time       : 1(s)
+Peak Memory Used      : 259.72(M)
+
+
+LVS Summary
+Total CPU Time        : 2(s)
+Total Real Time       : 2(s)
+Peak Memory Used      : 259.72(M)
+
+    ##############################################################################################
+    #                                                                                            #
+    # Run Result             : MISMATCH                                                          #
+    #                                                                                            #
+    # Run Summary            : [ERROR] Connectivity Mismatches                                   #
+    #                        : [ERROR] Pin Mismatches                                            #
+    #                        : [INFO]  ERC Results: Empty                                        #
+    #                        : [INFO]  Extraction Clean                                          #
+    #                                                                                            #
+    # ERC Summary File       : MULT8.erc.sum                                                     #
+    # Extraction Report File : MULT8.lvs.rep                                                     #
+    # Comparison Report File : /home/ecegridfs/a/559mg109/simulation/pv_check/MULT8.lvs.rep.cls  #
+    #                                                                                            #
+    ##############################################################################################
+
+Checking in all SoftShare licenses.
+
+
+PVS Comparison Finished. Fri Dec 11 01:02:31 2026
+
