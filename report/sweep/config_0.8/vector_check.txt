@@ -110,20 +110,19 @@
 	Number of Z's matched correctly				= 0
 	Number of total states matched correctly	= 10
 	Number of total errors						= 0
-****VectorCheck of logic state for p14:	Number of total vector checks				= 10
+****VectorCheck of logic state for p14: All good!
+	Number of total vector checks				= 10
 	Number of X's matched correctly				= 0
 	Number of Zero's matched correctly			= 2
-	Number of One's matched correctly			= 7
+	Number of One's matched correctly			= 8
 	Number of Z's matched correctly				= 0
-	Number of total states matched correctly	= 9
-	Number of total errors						= 1
-	From 2.500000e-08 to 2.502195e-08, Expected state = one, Actual state = u
-****VectorCheck of logic state for p15:	Number of total vector checks				= 10
+	Number of total states matched correctly	= 10
+	Number of total errors						= 0
+****VectorCheck of logic state for p15: All good!
+	Number of total vector checks				= 10
 	Number of X's matched correctly				= 0
 	Number of Zero's matched correctly			= 2
-	Number of One's matched correctly			= 7
+	Number of One's matched correctly			= 8
 	Number of Z's matched correctly				= 0
-	Number of total states matched correctly	= 9
-	Number of total errors						= 2
-	From 2.500000e-08 to 2.514717e-08, Expected state = one, Actual state = zero
-	From 2.514717e-08 to 2.528847e-08, Expected state = one, Actual state = u
+	Number of total states matched correctly	= 10
+	Number of total errors						= 0

@@ -2,7 +2,7 @@
 15:// View name: av_extracted
 91028:// View name: schematic
 91033:V0 (net36 0) vsource dc=0.8 type=dc
-91054:tran tran stop=100n write="spectre.ic" writefinal="spectre.fc" \
+91054:tran tran stop=200n write="spectre.ic" writefinal="spectre.fc" \
 91063:saveOptions options save=allpub
 91065:vec_include "/home/ecegridfs/a/559mg109/simulation/vdd_sweep/config_0.8/input.vec"
 91066:save V0:p

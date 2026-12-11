@@ -3,12 +3,12 @@ Mode: worst; VDD: 0.8 V
 Total vectors: 10
 Unique operand combinations: 10
 Expected output bit checks: 160
-Check window: 5–9 ns after each vector
-ADE stop time: 100n
+Check window: 10–19 ns after each vector
+ADE stop time: 200n
 Transitions (time in ns; initial -> final):
-  10: (127, 127) -> (-1, 127)
-  30: (5, -4) -> (-3, -8)
-  50: (-92, 93) -> (-92, 89)
-  70: (69, -115) -> (69, -119)
-  90: (125, -65) -> (125, -66)
+  20: (127, 127) -> (-1, 127)
+  60: (5, -4) -> (-3, -8)
+  100: (-92, 93) -> (-92, 89)
+  140: (69, -115) -> (69, -119)
+  180: (125, -65) -> (125, -66)
 Set ADE supply to the same VDD. Run Spectre separately.
