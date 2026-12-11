@@ -3,14 +3,20 @@
 # Run work goes to $HOME/simulation/pv_check; short text summaries go to report/pv/
 # and are pushed to GitHub.
 #
-# Usage (from a Cadence shell):  bash MULT8_TB/pv_check.sh
+# Usage (from a Cadence shell):  bash MULT8_TB/pv_check.sh [plain|convpin]
+#   convpin: stream out with pin names written as text (-convertPin geomAndText)
 set -uo pipefail
+VARIANT="${1:-plain}"
+case "$VARIANT" in
+  convpin) STRMOPTS="-convertPin geomAndText";;
+  *) STRMOPTS="";;
+esac
 TB="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 ROOT="$(cd "$TB/.." && pwd)"
 LIB=final; TOP=MULT8
 P=/package/eda/cadence/gpdk045/gpdk045_v_6_0
-D="${PVROOT:-$HOME/simulation/pv_check}"
-OUT="$ROOT/report/pv"
+D="${PVROOT:-$HOME/simulation/pv_check}/$VARIANT"
+OUT="$ROOT/report/pv/$VARIANT"
 rm -rf "$D" "$OUT"; mkdir -p "$D" "$OUT"
 
 # cds.lib that defines the library (the one Virtuoso/OCEAN use from the repo directory).
@@ -25,9 +31,13 @@ echo "INCLUDE $CDSLIB" > "$D/cds.lib"
 cd "$D"
 # 1. Layout -> GDS
 strmout -library $LIB -strmFile $D/$TOP.gds -topCell $TOP -view layout \
-  -layerMap $P/gpdk045/gpdk045.layermap -logFile $D/strmout.txt > /dev/null 2>&1
+  -layerMap $P/gpdk045/gpdk045.layermap $STRMOPTS -logFile $D/strmout.txt > /dev/null 2>&1
 echo "strmout: $(ls -l $D/$TOP.gds 2>&1)" | tee -a "$OUT/env.txt"
 tail -15 $D/strmout.txt > "$OUT/strmout_tail.txt" 2>/dev/null
+grep -iE "warn|error" $D/strmout.txt | head -10 >> "$OUT/strmout_tail.txt"
+python3 "$TB/gds_texts.py" $D/$TOP.gds $TOP > "$OUT/gds_texts.txt" 2>&1
+grep -n -iE "text|label|attach|port" $P/pvs/pvlLVS.rul | head -80 > "$OUT/rul_text.txt"
+grep -iE "pin|label|text" $P/gpdk045/gpdk045.layermap | head -80 > "$OUT/layermap_pins.txt"
 
 # 2. Schematic -> CDL (auCdl)
 cat > si.env <<EOF
@@ -107,9 +117,11 @@ pvs -lvs -top_cell $TOP -source_top_cell $TOP -control $TOP.lvs.ctl $P/pvs/pvlLV
 cp $D/$TOP.lvs.rep "$OUT/lvs_report.txt" 2>/dev/null
 grep -iE "Comparison|Run Result|MATCH|Extraction|ERC Results|errors?" $D/lvs_run.txt | grep -v LMF | head -20 > "$OUT/lvs_key.txt"
 tail -30 $D/lvs_run.txt > "$OUT/lvs_run_tail.txt"
+head -120 $D/$TOP.lvs.rep.cls > "$OUT/lvs_cls_head.txt" 2>/dev/null
+grep -n -iE -A3 "pin|port|mismatch" $D/$TOP.lvs.rep.cls | sed -n 1,200p > "$OUT/lvs_cls_pins.txt" 2>/dev/null
 
 echo "---- DRC ----"; cat "$OUT/drc_key.txt"
 echo "---- LVS ----"; cat "$OUT/lvs_key.txt"; head -60 "$OUT/lvs_report.txt" 2>/dev/null
 
 cd "$ROOT"
-git add -f report/pv && git commit -q -m "PVS DRC/LVS summaries for MULT8" && git push -q && echo "pushed to GitHub"
+git add -f report/pv && git commit -q -m "PVS DRC/LVS summaries for MULT8 ($VARIANT)" && git push -q && echo "pushed to GitHub"
