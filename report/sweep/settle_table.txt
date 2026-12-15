@@ -1,6 +1,0 @@
-config_0.7: delay(changed) 9.4510 ns (69,-115)->(69,-119) p13 | settle(any) 10.4647 ns (-1,127)->(5,-4) p15   [ppa_20261211_010146_PIYvUz]
-config_0.8: delay(changed) 4.7270 ns (125,-65)->(125,-66) p13 | settle(any) 5.1906 ns (-1,127)->(5,-4) p15   [ppa_20261211_005635_7RTWT7]
-config_0.9: delay(changed) 2.9605 ns (125,-65)->(125,-66) p13 | settle(any) 3.2242 ns (-1,127)->(5,-4) p15   [ppa_20261211_003704_aqSbJQ]
-config_1.0: delay(changed) 2.1303 ns (69,-115)->(69,-119) p13 | settle(any) 2.3042 ns (-1,127)->(5,-4) p15   [ppa_20261211_003211_FI2FFS]
-config_1.1: delay(changed) 1.6800 ns (-92,93)->(-92,89) p13 | settle(any) 1.7974 ns (-1,127)->(5,-4) p15   [ppa_20261211_002551_H2TeRn]
-schematic_1.1: delay(changed) 0.7526 ns (5,-4)->(-3,-8) p15 | settle(any) 0.7710 ns (-1,127)->(5,-4) p15   [ppa_20261211_004746_vznQQ1]

@@ -1,5 +1,0 @@
-Time used: CPU = 50.9 s, elapsed = 54 s, util. = 94.4%.
-Time spent in licensing: elapsed = 821 ms.
-Peak memory used = 403 Mbytes.
-Simulation started at: 12:46:52 AM, Fri Dec 11, 2026, ended at: 12:47:46 AM, Fri Dec 11, 2026, with elapsed time (wall clock): 54 s.
-spectre completes with 0 errors, 0 warnings, and 7 notices.

@@ -1,1 +1,0 @@
-        0x2802823 "Virtuoso (R) Visualization & Analysis XL": ("virtuoso" "virtuoso")  1920x1029+0+24  +0+51
